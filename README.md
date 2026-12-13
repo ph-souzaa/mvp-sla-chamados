@@ -12,7 +12,9 @@ O projeto treina um modelo de machine learning que, **no momento da abertura de 
 
 ## Vídeo de apresentação
 
-[video/apresentacao_mvp.mp4](video/apresentacao_mvp.mp4) (2min28s)
+Assista no YouTube: <https://youtu.be/gjpJapWeANE> (2min28s)
+
+O mesmo vídeo está no repositório, em [video/apresentacao_mvp.mp4](video/apresentacao_mvp.mp4).
 
 ## Estrutura
 
