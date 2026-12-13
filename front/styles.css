@@ -1,0 +1,136 @@
+:root {
+  --fundo: #f4f6f9;
+  --superficie: #ffffff;
+  --texto: #1c2430;
+  --texto-suave: #5b6675;
+  --borda: #d5dbe3;
+  --destaque: #2a78d6;
+  --destaque-escuro: #1f5fad;
+  --ok: #1e7a46;
+  --ok-fundo: #e6f4ec;
+  --risco: #b42318;
+  --risco-fundo: #fdecea;
+}
+
+* {
+  box-sizing: border-box;
+}
+
+body {
+  margin: 0;
+  font-family: system-ui, -apple-system, "Segoe UI", Roboto, sans-serif;
+  color: var(--texto);
+  background: var(--fundo);
+}
+
+.pagina {
+  max-width: 760px;
+  margin: 0 auto;
+  padding: 40px 20px;
+}
+
+.cabecalho h1 {
+  margin: 0 0 8px;
+  font-size: 1.7rem;
+}
+
+.cabecalho p {
+  margin: 0 0 24px;
+  color: var(--texto-suave);
+}
+
+.cartao,
+.resultado {
+  background: var(--superficie);
+  border: 1px solid var(--borda);
+  border-radius: 12px;
+  padding: 24px;
+}
+
+.grade {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(220px, 1fr));
+  gap: 16px;
+}
+
+label {
+  display: flex;
+  flex-direction: column;
+  gap: 6px;
+  font-size: 0.9rem;
+  font-weight: 600;
+}
+
+select,
+input {
+  padding: 10px;
+  font: inherit;
+  font-weight: 400;
+  color: var(--texto);
+  background: var(--superficie);
+  border: 1px solid var(--borda);
+  border-radius: 8px;
+}
+
+select:focus,
+input:focus,
+button:focus-visible {
+  outline: 2px solid var(--destaque);
+  outline-offset: 1px;
+}
+
+button {
+  margin-top: 24px;
+  padding: 12px 28px;
+  font: inherit;
+  font-weight: 600;
+  color: #ffffff;
+  background: var(--destaque);
+  border: none;
+  border-radius: 8px;
+  cursor: pointer;
+}
+
+button:hover {
+  background: var(--destaque-escuro);
+}
+
+button:disabled {
+  opacity: 0.6;
+  cursor: wait;
+}
+
+.resultado {
+  margin-top: 20px;
+  border-left-width: 6px;
+}
+
+.resultado h2 {
+  margin: 0 0 6px;
+  font-size: 1.25rem;
+}
+
+.resultado p {
+  margin: 0;
+  color: var(--texto-suave);
+}
+
+.resultado--ok {
+  background: var(--ok-fundo);
+  border-color: var(--ok);
+}
+
+.resultado--ok h2 {
+  color: var(--ok);
+}
+
+.resultado--risco,
+.resultado--erro {
+  background: var(--risco-fundo);
+  border-color: var(--risco);
+}
+
+.resultado--risco h2,
+.resultado--erro h2 {
+  color: var(--risco);
+}

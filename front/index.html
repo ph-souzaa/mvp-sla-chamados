@@ -1,0 +1,63 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Previsão de SLA de chamados</title>
+  <link rel="stylesheet" href="styles.css">
+</head>
+
+<body>
+  <main class="pagina">
+    <header class="cabecalho">
+      <h1>Previsão de SLA de chamados</h1>
+      <p>Informe os dados da abertura do chamado para saber se ele corre risco de estourar o SLA.</p>
+    </header>
+
+    <form id="form-chamado" class="cartao" novalidate>
+      <div class="grade">
+        <label>Canal de contato
+          <select id="canal_contato" name="canal_contato" required></select>
+        </label>
+        <label>Local
+          <select id="local" name="local" required></select>
+        </label>
+        <label>Categoria
+          <select id="categoria" name="categoria" required></select>
+        </label>
+        <label>Subcategoria
+          <select id="subcategoria" name="subcategoria" required></select>
+        </label>
+        <label>Grupo de atendimento
+          <select id="grupo_atendimento" name="grupo_atendimento" required></select>
+        </label>
+        <label>Data e hora de abertura
+          <input type="datetime-local" id="data_abertura" name="data_abertura" required>
+        </label>
+        <label>Impacto
+          <select id="impacto" name="impacto" required>
+            <option value="1">1 - Alto</option>
+            <option value="2" selected>2 - Médio</option>
+            <option value="3">3 - Baixo</option>
+          </select>
+        </label>
+        <label>Urgência
+          <select id="urgencia" name="urgencia" required>
+            <option value="1">1 - Alta</option>
+            <option value="2" selected>2 - Média</option>
+            <option value="3">3 - Baixa</option>
+          </select>
+        </label>
+      </div>
+
+      <button type="submit" id="botao-prever">Prever</button>
+    </form>
+
+    <section id="resultado" class="resultado" aria-live="polite" hidden></section>
+  </main>
+
+  <script src="scripts.js"></script>
+</body>
+
+</html>
